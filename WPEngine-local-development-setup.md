@@ -1,0 +1,40 @@
+Our Wordpress hosting provider, [WPEngine](https://wpengine.com), provides tools that support local development.
+
+## Install and configure DevKit
+
+### Prerequisites
+
+- Install and start [Docker desktop](https://www.docker.com/products/docker-desktop)
+- Install [Homebrew](https://docs.brew.sh/Installation) (MacOS only)
+
+1. Install DevKit via Homebrew
+
+        brew install wpengine/wpe-cli/wpe-cli
+
+2. Configure DevKit with your WPEngine creds
+
+        wpe setup
+
+When prompted, enter the email associated with your WPEngine account. Also generate WPEngine API credentials at https://my.wpengine.com/api_access and enter them when prompted. 
+
+## Clone and run dev site locally
+
+1. Change to the directory on your machine that you want to download the repository to
+
+        cd ~/git
+
+2. Clone the dev site
+
+        wpe clone orcidaboutdev
+
+3. Move to the directory you just cloned and start the development server
+
+        cd orcidaboutdev
+        wpe start
+
+The site should open automatically in your default browser at [http://orcidaboutdev.wpengine.com.test/](http://orcidaboutdev.wpengine.com.test/)
+
+## Configure Git push integration
+
+https://wpengine.com/git/
+
