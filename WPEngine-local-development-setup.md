@@ -50,5 +50,9 @@ To pull changes that others have made to our [WPEngine development site](http://
 
     git pull development master
 
+If need to completely reset your local environment to match the WPEngine development site (this will delete any local code changes, but database changes will remain):
+
+    git reset --hard development master
+
 
 
