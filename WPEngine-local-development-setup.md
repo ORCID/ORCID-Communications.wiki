@@ -38,14 +38,17 @@ The site should open automatically in your default browser at [http://orcidabout
 
 https://wpengine.com/git/
 
-## Pulling changes from the remote development site 
+## Pushing/pulling code changes
+
+### Pushing changes to WPEngine development site
+**Always pull changes from the remote site before attempting to push!** To deploy your local code changes to our [WPEngine development site](http://orcidaboutdev.wpengine.com/), use git push:
+
+    git push development master
+    
+### Pulling changes from WPEngine development site
 To pull changes that others have made to our [WPEngine development site](http://orcidaboutdev.wpengine.com/), use git pull:
 
     git pull development master
 
-## Pushing changes to the remote development site
-To deploy your local code changes to our [WPEngine development site](http://orcidaboutdev.wpengine.com/), use git push:
 
-    git push development master
-    
 
