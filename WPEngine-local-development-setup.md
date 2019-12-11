@@ -54,5 +54,11 @@ If need to completely reset your local environment to match the WPEngine develop
 
     git reset --hard development master
 
+# Troubleshooting
+## Resetting your password
+Your local site can't send emails, so it's not possible to reset your password using the reset link in the UI. Instead, you can reset it using WP CLI and [One Time Login plugin](https://github.com/danielbachhuber/one-time-login):
 
+    cd ~/git/orcidaboutdev
+    wpe bash
+    wp plugin install one-time-login --activate && wp user one-time-login <user>
 
