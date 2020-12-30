@@ -1,4 +1,4 @@
-# Clear all the caches on the WordPress info site 
+## Clear all the caches on the WordPress info site 
 ### Useful when troubleshooting
 
 
