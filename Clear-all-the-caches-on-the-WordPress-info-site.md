@@ -6,6 +6,7 @@ Wpengine is pretty aggressive in caching so when you change CSS or a redirect or
 https://info.orcid.org/wp-admin/admin.php?page=wpengine-common
 
 
+![](./images/cache-purge-button.png)
 
 Or in the wpengine portal 
 https://my.wpengine.com/
