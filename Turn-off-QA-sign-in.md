@@ -5,7 +5,9 @@
 
 ![](./images/qa-toggle-1.png)
 
-- 2. Toggle on/off
+- 2. Select Utilities
 
 ![](./images/qa-toggle-2.png)
+
+- 3. Toggle on/off
 ![](./images/qa-toggle-3.png)
