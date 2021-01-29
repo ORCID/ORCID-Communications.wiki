@@ -4,7 +4,7 @@
 
 Updating the infosite requires different steps depending on the nature and variety of the work. Each kind is described below.
 
-For more information on how to take a manual backup on the site please see [Manually Creating a Backup on WPengine](./ORCID-Communications/wiki/Manually-creating-a-backup-on-wpengine)
+For more information on how to take a manual backup on the site please see [Manually Creating a Backup on WPengine](./Manually-creating-a-backup-on-wpengine)
 
 ###  Existing Page updates 
 
@@ -41,7 +41,7 @@ Anything that is for the main content of the site and has had a location decided
 
 **Deploy menu changes locally first before pushing to Production**
 
-1. First fire up your [Local environment](./ORCID-Communications.wiki/WPEngine-local-development-setup.md)
+1. First fire up your [Local environment](./WPEngine-local-development-setup.md)
 2. Pull down from production
 3. Make the changes you wish to make
 4. You may need to do additional styling and layout changes in the mega menu settings 
@@ -52,7 +52,7 @@ Anything that is for the main content of the site and has had a location decided
 
 **Deploy style changes locally first before pushing to Production**
 
-1. First fire up your [Local environment](./ORCID-Communications.wiki/WPEngine-local-development-setup.md)
+1. First fire up your [Local environment](./WPEngine-local-development-setup.md)
 2. Pull down from production
 3. Make the changes you wish to make to your CSS file
 5. Check them in your local environment
