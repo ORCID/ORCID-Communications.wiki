@@ -4,7 +4,7 @@
 
 Updating the infosite requires different steps depending on the nature and variety of the work. Each kind is described below.
 
-For more information on how to take a manual backup on the site please see [Manually Creating a Backup on WPengine](/ORCID-Communications.wiki/Manually-creating-a-backup-on-wpengine.md)
+For more information on how to take a manual backup on the site please see [Manually Creating a Backup on WPengine](./ORCID-Communications.wiki/Manually-creating-a-backup-on-wpengine.md)
 
 ###  Existing Page updates 
 
